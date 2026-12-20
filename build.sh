@@ -13,7 +13,7 @@ xcursorgen assets/line90.cursor        cross-cursor/cursors/ew-resize     &&
 xcursorgen assets/small-line90.cursor  cross-cursor/cursors/grabbing      &&
 xcursorgen assets/arrow180.cursor      cross-cursor/cursors/grab          &&
 xcursorgen assets/question-mark.cursor cross-cursor/cursors/help          &&
-xcursorgen assets/cross45.cursor       cross-cursor/cursors/left-ptr      &&
+xcursorgen assets/cross45.cursor       cross-cursor/cursors/left_ptr      &&
 xcursorgen assets/cross90.cursor       cross-cursor/cursors/move          &&
 xcursorgen assets/line0.cursor         cross-cursor/cursors/n-resize      &&
 xcursorgen assets/line45.cursor        cross-cursor/cursors/ne-resize     &&
@@ -25,7 +25,7 @@ xcursorgen assets/red-cross45.cursor   cross-cursor/cursors/no-drop       &&
 xcursorgen assets/red-cross45.cursor   cross-cursor/cursors/not-allowed   &&
 xcursorgen assets/arrow0.cursor        cross-cursor/cursors/pointer       &&
 xcursorgen assets/spin-fast.cursor     cross-cursor/cursors/progress      &&
-xcursorgen assets/cross45.cursor       cross-cursor/cursors/right-ptr     &&
+xcursorgen assets/cross45.cursor       cross-cursor/cursors/right_ptr     &&
 xcursorgen assets/line0.cursor         cross-cursor/cursors/row-resize    &&
 xcursorgen assets/line0.cursor         cross-cursor/cursors/s-resize      &&
 xcursorgen assets/line135.cursor       cross-cursor/cursors/se-resize     &&
